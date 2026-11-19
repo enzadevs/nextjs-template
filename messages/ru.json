@@ -1,0 +1,17 @@
+{
+  "Metadata": {
+    "title": "Шаблон Next",
+    "description": "Стартовый шаблон Next.js 16"
+  },
+  "Common": {
+    "toggleTheme": "Сменить тему"
+  },
+  "HomePage": {
+    "title": "Привет",
+    "cardTitle": "Всё работает",
+    "cardDescription": "Тема, язык, форматирование и компоненты в одном месте.",
+    "inputPlaceholder": "Введите что-нибудь...",
+    "toastButton": "Показать уведомление",
+    "toastMessage": "Работает!"
+  }
+}

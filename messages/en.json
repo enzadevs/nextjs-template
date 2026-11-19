@@ -1,0 +1,17 @@
+{
+  "Metadata": {
+    "title": "Next template",
+    "description": "Next.js 16 starter template"
+  },
+  "Common": {
+    "toggleTheme": "Toggle theme"
+  },
+  "HomePage": {
+    "title": "Hello",
+    "cardTitle": "Everything works",
+    "cardDescription": "Theme, language, formatting and components in one place.",
+    "inputPlaceholder": "Type something...",
+    "toastButton": "Show toast",
+    "toastMessage": "It works!"
+  }
+}
