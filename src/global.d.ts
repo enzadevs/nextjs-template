@@ -1,4 +1,4 @@
-import type { Locale } from "@/i18n/config"
+import type { Locale } from "@/src/i18n/config"
 import en from "../messages/en.json"
 
 declare module "next-intl" {
